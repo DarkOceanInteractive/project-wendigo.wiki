@@ -229,3 +229,12 @@ public class MoveObjectAlongDirection : MonoBehaviour
 ```
 
 > **Note**: this last example code can be reused to make smooth transitions between values such as colors or intensities.
+
+## Resources
+
+Resources used during the development of this feature:
+
+- General explanations and formulas for Bézier curves: https://en.wikipedia.org/wiki/B%C3%A9zier_curve
+- An approach on Bézier curves derivatives: https://pages.mtu.edu/~shene/COURSES/cs3621/NOTES/spline/Bezier/bezier-der.html
+- Cubic Bézier curve visualization tool: https://www.desmos.com/calculator/ebdtbxgbq0
+- Video explaining Bézier curves and some of their possible uses: https://youtu.be/aVwxzDHniEw
